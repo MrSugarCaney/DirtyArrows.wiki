@@ -14,16 +14,16 @@ Welcome to the DirtyArrows Wiki. Here you will find all information needed to se
 * Commands and Permissions
 * Changelog
 
-### Latest version: Version 2.7
+### Latest version: Version 3.0
 Get it here: http://dev.bukkit.org/bukkit-plugins/dirtyarrows/
 
 ###A little about me
-Hello folks! I'm MrSugarCaney, a 16 years old boy settled in The Netherlands and in love with my computer. I like programming in my spare time and I'm always willing to better almost everything, including programming. So if you would help me with my programming-journey, I'll be extremely happy. My ultimate goal: Make as many people smile in the whole world, and I hope this project will contribute to it :)
+Hello folks! I'm MrSugarCaney, a 17 years old boy settled in The Netherlands and in love with my computer. I like programming in my spare time and I'm always willing to better almost everything, including programming. So if you would help me with my programming-journey, I'll be extremely happy. My ultimate goal: Make as many people smile in the whole world, and I hope this project will contribute to it :)
 
 ###All my work
 I did more than only creating CrystalQuest, check out my other projects I've been working on past couple of years:
 * `BUK` [CrystalQuest](http://dev.bukkit.org/bukkit-plugins/crystalquest) // A fast-paced PvP minigame where all's about bling.
-* `BUK` [DirtyArrows](http://dev.bukkit.org/bukkit-plugins/dirtyarrows) // Adds over 35 (new) bow-abilities. Get'm with ya Bastard!
+* `BUK` [DirtyArrows](http://dev.bukkit.org/bukkit-plugins/dirtyarrows) // Adds over 40 (new) bow-abilities. Get'm with ya Bastard!
 * `BUK` [FoodBalance](http://dev.bukkit.org/bukkit-plugins/foodbalance/) // Force people to eat healthy (varied).
 * `BUK` [SugCubeCommandPack](http://dev.bukkit.org/server-mods/sccp/) // My first (test) plugin. Just adds some simple commands.
 * `BUK` [SweetPvP](http://dev.bukkit.org/bukkit-plugins/sweetpvp/) // Simple PvP manager. Manage your PvP arenas easily in style.
